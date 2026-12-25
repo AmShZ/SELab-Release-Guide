@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "lint": "eslint src", "test": "vitest run src", "build": "vite build --base=/SELab-Release-Guide/",
-    "preview": "vite preview --port 4173", "e2e": "playwright test e2e"
+    "preview": "vite preview --base=/SELab-Release-Guide/ --port 4173", "e2e": "playwright test e2e"
   },
   "dependencies": {"react":"18.3.1","react-dom":"18.3.1"},
   "devDependencies": {"vite":"6.4.1","vitest":"3.2.6","eslint":"9.39.1","@playwright/test":"1.55.1"}
